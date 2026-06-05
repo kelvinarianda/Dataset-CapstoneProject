@@ -1,17 +1,25 @@
-# Dataset besar
+# Raw dataset besar
 Raw/
-Processed/
 
-# Python
+# Python cache
 __pycache__/
 *.pyc
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Virtual env
+# Virtual environment
 venv/
 .env
 
 # VSCode
 .vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model besar (optional)
+*.h5
+*.pkl
+*.joblib

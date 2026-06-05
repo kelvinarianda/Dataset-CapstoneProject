@@ -100,7 +100,7 @@ cv=pd.read_csv(
 )
 
 job=pd.read_csv(
-    '../Processed/job_processed.csv'
+    '../Processed/job_sample.csv'
 )
 
 pair=pd.read_csv(
