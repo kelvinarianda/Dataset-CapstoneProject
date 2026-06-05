@@ -1,0 +1,29 @@
+skill_name,skill_category,skill_type
+python,Programming,Technical
+sql,Programming,Technical
+aws,Cloud_DevOps,Technical
+docker,Cloud_DevOps,Technical
+photoshop,Design,Technical
+communication,Soft_Skills,Soft
+html,Programming,Technical
+css,Programming,Technical
+react,Programming,Technical
+nodejs,Programming,Technical
+flask,Programming,Technical
+django,Programming,Technical
+mysql,Programming,Technical
+postgresql,Programming,Technical
+mongodb,Programming,Technical
+git,Cloud_DevOps,Technical
+linux,Cloud_DevOps,Technical
+devops,Cloud_DevOps,Technical
+ethical hacking,Cybersecurity,Technical
+penetration testing,Cybersecurity,Technical
+cyber security,Cybersecurity,Technical
+agile,Management,Technical
+scrum,Management,Technical
+jira,Management,Technical
+ui,Design,Technical
+ux,Design,Technical
+marketing,Business,Technical
+seo,Business,Technical

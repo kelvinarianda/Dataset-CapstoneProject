@@ -1,0 +1,142 @@
+[
+    {
+        "skill_name": "python",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "sql",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "aws",
+        "skill_category": "Cloud_DevOps",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "docker",
+        "skill_category": "Cloud_DevOps",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "photoshop",
+        "skill_category": "Design",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "communication",
+        "skill_category": "Soft_Skills",
+        "skill_type": "Soft"
+    },
+    {
+        "skill_name": "html",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "css",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "react",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "nodejs",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "flask",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "django",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "mysql",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "postgresql",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "mongodb",
+        "skill_category": "Programming",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "git",
+        "skill_category": "Cloud_DevOps",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "linux",
+        "skill_category": "Cloud_DevOps",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "devops",
+        "skill_category": "Cloud_DevOps",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "ethical hacking",
+        "skill_category": "Cybersecurity",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "penetration testing",
+        "skill_category": "Cybersecurity",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "cyber security",
+        "skill_category": "Cybersecurity",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "agile",
+        "skill_category": "Management",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "scrum",
+        "skill_category": "Management",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "jira",
+        "skill_category": "Management",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "ui",
+        "skill_category": "Design",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "ux",
+        "skill_category": "Design",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "marketing",
+        "skill_category": "Business",
+        "skill_type": "Technical"
+    },
+    {
+        "skill_name": "seo",
+        "skill_category": "Business",
+        "skill_type": "Technical"
+    }
+]

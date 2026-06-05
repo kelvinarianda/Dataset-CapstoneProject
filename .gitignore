@@ -1,0 +1,17 @@
+# Dataset besar
+Raw/
+Processed/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.env
+
+# VSCode
+.vscode/

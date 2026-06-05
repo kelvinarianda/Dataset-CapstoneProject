@@ -1,0 +1,34 @@
+
+
+Dataset Information
+
+CV Dataset:
+Resume Dataset
+
+Job Dataset:
+LinkedIn Job Posting Dataset
+
+Features:
+
+candidate_skills
+required_skills
+matched_skills
+missing_skills
+match_score
+
+Description:
+
+candidate_skills:
+Skill yang dimiliki kandidat
+
+required_skills:
+Skill yang dibutuhkan pekerjaan
+
+matched_skills:
+Skill yang cocok
+
+missing_skills:
+Skill yang belum dimiliki
+
+match_score:
+Nilai kecocokan kandidat
